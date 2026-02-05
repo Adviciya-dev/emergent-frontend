@@ -1,0 +1,236 @@
+// Mock data for Tora Bullion E-commerce
+
+export const goldCategories = [
+  { id: 'btc-bar', name: 'BTC BAR' },
+  { id: 'dore-bars', name: 'DORE BARS' },
+  { id: 'scrap-gold', name: 'SCRAP GOLD' },
+  { id: 'gold-coin', name: 'GOLD COIN' },
+  { id: 'pamp-bar', name: 'PAMP BAR' },
+  { id: 'gold-powder', name: 'GOLD POWDER' },
+];
+
+export const silverCategories = [
+  { id: 'silver-bar', name: 'SILVER BAR' },
+  { id: 'silver-coin', name: 'SILVER COIN' },
+  { id: 'silver-granules', name: 'SILVER GRANULES' },
+];
+
+export const goldProducts = [
+  {
+    id: 1,
+    category: 'pamp-bar',
+    weight: '2 tola',
+    name: 'PAMP 2 TOLA BAR',
+    purity: '9999',
+    priceBHD: 13569.46,
+    priceUSD: 3693.38,
+    image: 'https://images.unsplash.com/photo-1610375461246-83df859d849d?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 2,
+    category: 'gold-coin',
+    weight: '10 gm',
+    name: 'Gold Coin',
+    purity: '916',
+    priceBHD: 5329.03,
+    priceUSD: 1450.47,
+    image: 'https://images.unsplash.com/photo-1624365169106-1f1f4cd65c91?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 3,
+    category: 'scrap-gold',
+    weight: '100 gm',
+    name: 'Gold Scrap',
+    purity: '995',
+    priceBHD: 58258,
+    priceUSD: 15856.83,
+    image: 'https://images.unsplash.com/photo-1611107683227-e9060eccd846?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 4,
+    category: 'dore-bars',
+    weight: '1 kg',
+    name: 'Gold Dore Bars 1 KG',
+    purity: '999',
+    priceBHD: 581365.39,
+    priceUSD: 158237.72,
+    image: 'https://images.unsplash.com/photo-1624365168785-c65be9114821?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 5,
+    category: 'gold-powder',
+    weight: '100 gm',
+    name: 'Gold Powder',
+    purity: '9999',
+    priceBHD: 58197.45,
+    priceUSD: 15840.35,
+    image: 'https://images.pexels.com/photos/8442429/pexels-photo-8442429.jpeg?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 6,
+    category: 'btc-bar',
+    weight: '1 oz',
+    name: 'BTC Gold Bar',
+    purity: '9999',
+    priceBHD: 9823.50,
+    priceUSD: 2673.85,
+    image: 'https://images.unsplash.com/photo-1610375461369-d613b564f4c4?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 7,
+    category: 'pamp-bar',
+    weight: '1 tola',
+    name: 'PAMP 1 TOLA BAR',
+    purity: '9999',
+    priceBHD: 6784.73,
+    priceUSD: 1846.69,
+    image: 'https://images.unsplash.com/photo-1624365169364-0640dd10e180?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 8,
+    category: 'gold-coin',
+    weight: '1 oz',
+    name: 'Gold Maple Leaf',
+    purity: '9999',
+    priceBHD: 9756.20,
+    priceUSD: 2655.53,
+    image: 'https://images.pexels.com/photos/8442342/pexels-photo-8442342.jpeg?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+];
+
+export const silverProducts = [
+  {
+    id: 101,
+    category: 'silver-bar',
+    weight: '1 kg',
+    name: 'Silver Bar 1 KG',
+    purity: '999',
+    priceBHD: 1245.80,
+    priceUSD: 339.15,
+    image: 'https://images.unsplash.com/photo-1707783764111-502472d31ace?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 102,
+    category: 'silver-coin',
+    weight: '1 oz',
+    name: 'Silver Eagle',
+    purity: '999',
+    priceBHD: 42.50,
+    priceUSD: 11.57,
+    image: 'https://images.unsplash.com/photo-1623743558917-37d9ab9e3b34?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 103,
+    category: 'silver-bar',
+    weight: '100 gm',
+    name: 'Silver Bar 100gm',
+    purity: '999',
+    priceBHD: 124.58,
+    priceUSD: 33.92,
+    image: 'https://images.unsplash.com/photo-1616536368667-99f53a750fb8?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 104,
+    category: 'silver-coin',
+    weight: '1 oz',
+    name: 'Silver Maple Leaf',
+    purity: '9999',
+    priceBHD: 45.20,
+    priceUSD: 12.30,
+    image: 'https://images.unsplash.com/photo-1621862623900-832ef4dd24aa?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+  {
+    id: 105,
+    category: 'silver-granules',
+    weight: '500 gm',
+    name: 'Silver Granules',
+    purity: '999',
+    priceBHD: 622.90,
+    priceUSD: 169.58,
+    image: 'https://images.unsplash.com/photo-1707783764111-502472d31ace?w=400&h=400&fit=crop',
+    inStock: true,
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Saira Abubacker',
+    text: 'Being a regular customer with Tora, I like the personal approach they take with every purchase. I always feel secure and confident with my investments. The team always provides updates, making sure I am aware of every step in the process. Superb service.',
+    rating: 5,
+  },
+  {
+    id: 2,
+    name: 'Nisha P',
+    text: 'What stands out about Tora Bullion is their attention to detail and how they make customers feel like a priority. From good pricing to assured trust in their purity, everything is handled with professionalism. I have recommended Tora to many friends and family.',
+    rating: 5,
+  },
+  {
+    id: 3,
+    name: 'Mohammed Saif',
+    text: "As a first-time gold buyer, I was a bit confused, but Tora Bullion made everything easy. Their staff was really responsive, helping me through every step of the process and answering all my questions. They have earned my trust, and I'll definitely be purchasing from them again.",
+    rating: 5,
+  },
+  {
+    id: 4,
+    name: 'Ahmed K',
+    text: 'Tora Bullion provides a hassle-free experience every time I buy gold and silver from them. They truly understand the customer needs, offering both great prices and exceptional service. Definitely Tora is my go-to bullion dealer in Dubai!',
+    rating: 5,
+  },
+  {
+    id: 5,
+    name: 'John Lamon',
+    text: 'I was a bit skeptical at first when it came to buying gold, but Tora Bullion made the process incredibly easy and stress-free. Their staff was quick to respond to my inquiries, and they ensured that my order was ready on time. Top-class service!',
+    rating: 5,
+  },
+];
+
+export const livePrices = {
+  gold: {
+    ask: 2683.45,
+    bid: 2681.20,
+    change: +12.35,
+    changePercent: +0.46,
+  },
+  silver: {
+    ask: 31.25,
+    bid: 31.18,
+    change: +0.42,
+    changePercent: +1.36,
+  },
+};
+
+export const whyInvest = [
+  {
+    id: 1,
+    title: 'Diversification of Investment Portfolio',
+    description: 'Investing in gold allows you to have a diversified portfolio. As gold does not have the risks of a tangible asset like a stock or bond, this is a strategic way to balance your portfolio.',
+  },
+  {
+    id: 2,
+    title: 'Global Value Storage',
+    description: 'The value of gold and silver is universal. It goes beyond the borders of a country to give you an asset that holds value and power anywhere in the world.',
+  },
+  {
+    id: 3,
+    title: 'Protection Against Inflation',
+    description: 'Gold is considered a reliable protection against inflation and deflation. The value of gold often increases during inflation, and during deflation, it retains its purchasing power.',
+  },
+  {
+    id: 4,
+    title: 'Long-Term Capital Growth',
+    description: 'Gold Bullion is a long term investment as it has always been consistent with its performance in the market throughout history.',
+  },
+];
